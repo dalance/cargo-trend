@@ -13,7 +13,7 @@
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="284" x2="589" y2="284"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="279" x2="589" y2="279"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="274" x2="589" y2="274"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="268" x2="589" y2="268"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="269" x2="589" y2="269"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="263" x2="589" y2="263"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="258" x2="589" y2="258"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="253" x2="589" y2="253"/>
@@ -28,7 +28,7 @@
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="207" x2="589" y2="207"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="202" x2="589" y2="202"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="197" x2="589" y2="197"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="191" x2="589" y2="191"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="192" x2="589" y2="192"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="186" x2="589" y2="186"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="181" x2="589" y2="181"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="176" x2="589" y2="176"/>
@@ -43,22 +43,22 @@
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="130" x2="589" y2="130"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="125" x2="589" y2="125"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="120" x2="589" y2="120"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="114" x2="589" y2="114"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="115" x2="589" y2="115"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="109" x2="589" y2="109"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="104" x2="589" y2="104"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="99" x2="589" y2="99"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="94" x2="589" y2="94"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="89" x2="589" y2="89"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="84" x2="589" y2="84"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="78" x2="589" y2="78"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="73" x2="589" y2="73"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="79" x2="589" y2="79"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="74" x2="589" y2="74"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="68" x2="589" y2="68"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="63" x2="589" y2="63"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="58" x2="589" y2="58"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="53" x2="589" y2="53"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="48" x2="589" y2="48"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="43" x2="589" y2="43"/>
-<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="37" x2="589" y2="37"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="38" x2="589" y2="38"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="32" x2="589" y2="32"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="27" x2="589" y2="27"/>
 <line opacity="0.1" stroke="#000000" stroke-width="1" x1="60" y1="22" x2="589" y2="22"/>
@@ -69,10 +69,10 @@ Fraction of dependent crates
 </text>
 <line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="294" x2="589" y2="294"/>
 <line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="243" x2="589" y2="243"/>
-<line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="191" x2="589" y2="191"/>
+<line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="192" x2="589" y2="192"/>
 <line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="140" x2="589" y2="140"/>
 <line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="89" x2="589" y2="89"/>
-<line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="37" x2="589" y2="37"/>
+<line opacity="0.2" stroke="#000000" stroke-width="1" x1="60" y1="38" x2="589" y2="38"/>
 <polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="59,10 59,339 "/>
 <text x="50" y="294" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 0.1
@@ -82,10 +82,10 @@ Fraction of dependent crates
 0.15
 </text>
 <polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,243 59,243 "/>
-<text x="50" y="191" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+<text x="50" y="192" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 0.2
 </text>
-<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,191 59,191 "/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,192 59,192 "/>
 <text x="50" y="140" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 0.25
 </text>
@@ -94,24 +94,28 @@ Fraction of dependent crates
 0.3
 </text>
 <polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,89 59,89 "/>
-<text x="50" y="37" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+<text x="50" y="38" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 0.35
 </text>
-<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,37 59,37 "/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="54,38 59,38 "/>
 <polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="60,340 589,340 "/>
 <text x="60" y="350" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 2026-11-09
 </text>
 <polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="60,340 60,345 "/>
-<text x="368" y="350" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+<text x="254" y="350" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
 2026-11-16
 </text>
-<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="368,340 368,345 "/>
-<polyline fill="none" opacity="1" stroke="#E61919" stroke-width="2" points="60,46 148,46 192,46 236,46 280,46 324,46 368,46 412,46 456,46 500,46 544,46 589,46 "/>
-<polyline fill="none" opacity="1" stroke="#BDE619" stroke-width="2" points="60,71 148,71 192,70 236,70 280,69 324,69 368,69 412,69 456,69 500,68 544,68 589,68 "/>
-<polyline fill="none" opacity="1" stroke="#19E66B" stroke-width="2" points="60,333 148,333 192,333 236,333 280,332 324,332 368,332 412,332 456,332 500,332 544,332 589,331 "/>
-<polyline fill="none" opacity="1" stroke="#196BE6" stroke-width="2" points="60,285 148,285 192,284 236,284 280,284 324,284 368,284 412,283 456,283 500,283 544,283 589,283 "/>
-<polyline fill="none" opacity="1" stroke="#BD19E6" stroke-width="2" points="60,139 148,139 192,139 236,139 280,139 324,139 368,139 412,139 456,138 500,138 544,138 589,138 "/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="254,340 254,345 "/>
+<text x="449" y="350" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+2026-11-23
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="449,340 449,345 "/>
+<polyline fill="none" opacity="1" stroke="#E61919" stroke-width="2" points="60,46 115,46 143,46 171,46 199,46 227,46 254,46 282,46 310,46 338,46 366,46 394,46 421,46 449,46 477,46 505,46 533,46 561,46 589,46 "/>
+<polyline fill="none" opacity="1" stroke="#BDE619" stroke-width="2" points="60,71 115,71 143,71 171,70 199,70 227,69 254,69 282,69 310,69 338,68 366,68 394,68 421,67 449,67 477,67 505,66 533,66 561,66 589,66 "/>
+<polyline fill="none" opacity="1" stroke="#19E66B" stroke-width="2" points="60,333 115,333 143,333 171,333 199,332 227,332 254,332 282,332 310,332 338,332 366,332 394,331 421,331 449,331 477,331 505,331 533,331 561,330 589,330 "/>
+<polyline fill="none" opacity="1" stroke="#196BE6" stroke-width="2" points="60,285 115,285 143,284 171,284 199,284 227,284 254,284 282,283 310,283 338,283 366,283 394,283 421,283 449,283 477,282 505,282 533,282 561,282 589,282 "/>
+<polyline fill="none" opacity="1" stroke="#BD19E6" stroke-width="2" points="60,139 115,139 143,139 171,139 199,139 227,139 254,139 282,139 310,139 338,138 366,138 394,138 421,138 449,138 477,138 505,138 533,138 561,138 589,138 "/>
 <rect x="65" y="130" width="101" height="89" opacity="1" fill="#FFFFFF" stroke="none"/>
 <rect x="65" y="130" width="101" height="89" opacity="1" fill="none" stroke="#000000"/>
 <text x="105" y="140" dy="0.76em" text-anchor="start" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
