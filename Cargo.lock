@@ -438,9 +438,9 @@ dependencies = [
 
 [[package]]
 name = "crates-index"
-version = "4.0.1"
+version = "4.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9ac09fb52aa2d784a4352bd3764b10679ff35965ec228d3c1a60d0aa0dfc4531"
+checksum = "55b8be3e77ba5ae704e302765e6b58bb872fce694745925c3bb6c57431ca1f36"
 dependencies = [
  "gix",
  "hex",
